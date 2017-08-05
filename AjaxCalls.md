@@ -1,7 +1,7 @@
 AjaxCalls is a set off class functions used to wrap API calls to the api's used in AoA. Example use bellow.
-`    AjaxCalls.dndMonstersAPI('Zombie',function(data){`
-	    `console.log(data);`
-    `});`
+`AjaxCalls.dndMonstersAPI('Zombie',function(data){
+    console.log(data);`
+});`
 
 Which would return;
 
